@@ -1,0 +1,8 @@
+# Goal：客户端发来的目标
+int32 target
+---
+# Result：任务结束时的最终结果
+int32 final_count
+---
+# Feedback：执行过程中的实时进度
+int32 current_count
